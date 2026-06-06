@@ -20,8 +20,6 @@ RUN apt-get update && apt-get install -y \
 
 COPY . .
 
-RUN npm install && npm run build
-
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
 
