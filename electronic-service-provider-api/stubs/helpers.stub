@@ -1,0 +1,312 @@
+<?php
+
+/**
+ * Laravel Helper Stubs for Intelephense
+ * This file provides type information for Laravel's helper functions.
+ * This file is NOT loaded at runtime - it's only used by IDEs for static analysis.
+ */
+
+/**
+ * Gets the value of an environment variable.
+ *
+ * @param string $key
+ * @param mixed $default
+ * @return mixed
+ */
+function env(string $key, mixed $default = null): mixed {}
+
+/**
+ * Get the path to the application.
+ *
+ * @param string $path
+ * @return string
+ */
+function app_path(string $path = ''): string {}
+
+/**
+ * Get the path to the base of the install.
+ *
+ * @param string $path
+ * @return string
+ */
+function base_path(string $path = ''): string {}
+
+/**
+ * Get the path to the application configuration files.
+ *
+ * @param string $path
+ * @return string
+ */
+function config_path(string $path = ''): string {}
+
+/**
+ * Get the path to the database directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function database_path(string $path = ''): string {}
+
+/**
+ * Get the path to the public/web directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function public_path(string $path = ''): string {}
+
+/**
+ * Get the path to the resources directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function resource_path(string $path = ''): string {}
+
+/**
+ * Get the path to the storage directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function storage_path(string $path = ''): string {}
+
+/**
+ * Get the path to the views directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function view_path(string $path = ''): string {}
+
+/**
+ * Get the root namespace of the application.
+ *
+ * @return string
+ */
+function root_namespace(): string {}
+
+/**
+ * Get the environment variable for the application.
+ *
+ * @param string $key
+ * @param mixed $default
+ * @return mixed
+ */
+function config(string $key, mixed $default = null): mixed {}
+
+/**
+ * Get an instance of the application service container.
+ *
+ * @param string|null $abstract
+ * @param array $parameters
+ * @return mixed|\Illuminate\Foundation\Application
+ */
+function app(string|null $abstract = null, array $parameters = []): mixed {}
+
+/**
+ * Get the available container binding for the given alias.
+ *
+ * @param string $abstract
+ * @return mixed
+ */
+function resolve(string $abstract): mixed {}
+
+/**
+ * Determine if the given value is fresh.
+ *
+ * @param mixed $value
+ * @param \DateTimeInterface|int $threshold
+ * @return bool
+ */
+function value(mixed $value, \DateTimeInterface|int $threshold = 0): bool {}
+
+/**
+ * Get the first element of an array.
+ *
+ * @param array|mixed $array
+ * @return mixed
+ */
+function head(array|mixed $array = []): mixed {}
+
+/**
+ * Get the last element of an array.
+ *
+ * @param array|mixed $array
+ * @return mixed
+ */
+function last(array|mixed $array = []): mixed {}
+
+/**
+ * Get the path to a versioned Vite file.
+ *
+ * @param string $entrypoint
+ * @param string|null $manifest
+ * @return \Illuminate\Http\ViteAbsoluteUrl|\Illuminate\Http\ViteManifest|string
+ */
+function vite(string $entrypoint = 'resources/js/app.js', string|null $manifest = null): \Illuminate\Http\ViteAbsoluteUrl|\Illuminate\Http\ViteManifest|string {}
+
+/**
+ * Escape HTML entities in a string.
+ *
+ * @param string|null $value
+ * @return string
+ */
+function e(?string $value = null): string {}
+
+/**
+ * Get the authenticated user instance.
+ *
+ * @return \Illuminate\Contracts\Auth\Authenticatable|null
+ */
+function auth(): \Illuminate\Contracts\Auth\Guard {}
+
+/**
+ * Get the Laravel facade root instance.
+ *
+ * @return mixed
+ */
+function mix(string $path, string|null $manifestDirectory = null): string|\Illuminate\Support\Vite|string {}
+
+/**
+ * Get a Carbon instance for the current time.
+ *
+ * @param string|null $time
+ * @param \DateTimeZone|string|null $tz
+ * @return \Carbon\Carbon
+ */
+function now(?string $time = null, \DateTimeZone|string|null $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get a Carbon instance for today.
+ *
+ * @param string|null $tz
+ * @return \Carbon\Carbon
+ */
+function today(?string $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get a Carbon instance for tomorrow.
+ *
+ * @param string|null $tz
+ * @return \Carbon\Carbon
+ */
+function tomorrow(?string $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get a Carbon instance for yesterday.
+ *
+ * @param string|null $tz
+ * @return \Carbon\Carbon
+ */
+function yesterday(?string $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get a Carbon instance for the given date.
+ *
+ * @param string|null $time
+ * @param \DateTimeZone|string|null $tz
+ * @return \Carbon\Carbon
+ */
+function today_aware(?string $time = null, \DateTimeZone|string|null $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get a Carbon instance for a given date and time.
+ *
+ * @param string|null $time
+ * @param \DateTimeZone|string|null $tz
+ * @return \Carbon\Carbon
+ */
+function date(?string $time = null, \DateTimeZone|string|null $tz = null): \Carbon\Carbon {}
+
+/**
+ * Get the class "basename" of the given object / class.
+ *
+ * @param object|string $class
+ * @return string
+ */
+function class_basename(object|string $class): string {}
+
+/**
+ * Get the class "namespace" of the given object / class.
+ *
+ * @param object|string $class
+ * @return string|null
+ */
+function class_namespace(object|string $class): ?string {}
+
+/**
+ * Dump the given variables and end the script.
+ *
+ * @return never
+ */
+function dd(mixed ...$vars): never {}
+
+/**
+ * Dump the given variables.
+ *
+ * @return void
+ */
+function dump(mixed ...$vars): void {}
+
+/**
+ * Get the URL to an asset.
+ *
+ * @param string $path
+ * @param bool|null $secure
+ * @return string
+ */
+function asset(string $path, bool|null $secure = null): string {}
+
+/**
+ * Generate the asset URL / path to an asset.
+ *
+ * @param string $path
+ * @param array $options
+ * @return string
+ */
+function url(string $path = '', array $options = []): string {}
+
+/**
+ * Generate a URL for a controller action.
+ *
+ * @param string|array $name
+ * @param mixed ...$parameters
+ * @return string
+ */
+function action(array|string $name, mixed ...$parameters): string {}
+
+/**
+ * Get the path to the storage directory.
+ *
+ * @param string $path
+ * @return string
+ */
+function storage(string $path = ''): string {}
+
+/**
+ * Determine if a given string contains a given substring.
+ *
+ * @param string $haystack
+ * @param string|string[] $needles
+ * @return bool
+ */
+function str_contains(string $haystack, string|array $needles): bool {}
+
+/**
+ * Determine if a given string starts with a given substring.
+ *
+ * @param string $haystack
+ * @param string|string[] $needles
+ * @return bool
+ */
+function str_starts_with(string $haystack, string|array $needles): bool {}
+
+/**
+ * Determine if a given string ends with a given substring.
+ *
+ * @param string $haystack
+ * @param string|string[] $needles
+ * @return bool
+ */
+function str_ends_with(string $haystack, string|array $needles): bool {}
