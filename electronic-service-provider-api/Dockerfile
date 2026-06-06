@@ -16,20 +16,15 @@ RUN apt-get update && apt-get install -y \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
     && docker-php-ext-install pdo_mysql mbstring exif pcntl bcmath gd zip \
     && curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer \
-    && composer install --no-dev --no-scripts --no-autoloader --prefer-dist \
     && rm -rf /var/lib/apt/lists/*
 
 COPY . .
 
-RUN composer dump-autoload --optimize \
-    && php artisan config:cache \
-    && php artisan route:cache \
-    && php artisan view:cache
-
-COPY --from=node:20-alpine /usr/local/bin/node /usr/local/bin/node
-
 RUN npm install && npm run build
 
-EXPOSE 8080
+COPY start.sh /start.sh
+RUN chmod +x /start.sh
 
-CMD ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8080"]
+EXPOSE $PORT
+
+CMD ["/start.sh"]
